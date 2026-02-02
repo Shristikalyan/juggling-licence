@@ -1,0 +1,8 @@
+{
+  "serviceName": "Apply for a juggling licence",
+  "plugins": {
+    "govuk-frontend": {
+      "rebrand": true
+    }
+  }
+}
